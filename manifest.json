@@ -1,0 +1,23 @@
+{
+  "id": "com.noorkashif.app",
+  "name": "نور کاشف — ترجمانِ نماز",
+  "short_name": "نور کاشف",
+  "description": "بچوں، طلبہ، گھر اور مدرسے کے لیے لفظ بہ لفظ نماز ترجمہ، مسنون دعائیں، احادیث اور کوئز کی مکمل آف لائن ایپ",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F5D4A",
+  "theme_color": "#0F5D4A",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
